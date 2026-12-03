@@ -88,7 +88,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .section-kicker>span:first-child,.hero-note>span:first-child{display:inline!important}
 
 /* Logo presentation: blend the light canvas of the header mark into the site background. */
-.wordmark-logo{display:block;width:190px;max-width:42vw;height:auto;max-height:64px;object-fit:contain;mix-blend-mode:multiply;background:transparent}
+.wordmark-logo{display:block;width:190px;max-width:42vw;height:auto;max-height:64px;object-fit:contain;background:transparent}
 @media(max-width:760px){.wordmark-logo{width:165px;max-height:58px}}
 
 /* Accessibility: skip navigation link */
