@@ -98,3 +98,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
 /* Keep the white lettering visible on the dark footer background. */
 .site-footer .footer-logo{mix-blend-mode:normal;}
+
+/* Slightly enlarge the header logo on light backgrounds. */
+.site-header .wordmark-logo{width:215px;max-height:76px;}
+@media(max-width:760px){.site-header .wordmark-logo{width:185px;max-height:64px;}}
