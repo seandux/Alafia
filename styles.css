@@ -107,3 +107,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .site-header{min-height:104px;height:104px;}
 .site-header .wordmark-logo{width:260px;max-width:none;max-height:none;height:auto;}
 @media(max-width:760px){.site-header{height:88px;min-height:88px}.site-header .wordmark-logo{width:220px;max-width:none;max-height:none;height:auto}}
+
+/* Nudge the enlarged header logo slightly back toward the left edge. */
+.site-header .wordmark{transform:translateX(-12px);}
+@media(max-width:760px){.site-header .wordmark{transform:translateX(-8px);}}
