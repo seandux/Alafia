@@ -107,8 +107,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
 /* Enlarged header logo, kept at its original horizontal position */
 .site-header{min-height:104px;height:104px;}
-.site-header .wordmark-logo{width:235px;max-width:none;max-height:none;height:auto;}
-@media(max-width:760px){.site-header{height:88px;min-height:88px}.site-header .wordmark-logo{width:200px;max-width:none;max-height:none;height:auto}}
+.site-header .wordmark-logo{width:175px;max-width:none;max-height:none;height:auto;}
+@media(max-width:760px){.site-header{height:88px;min-height:88px}.site-header .wordmark-logo{width:150px;max-width:none;max-height:none;height:auto}}
 
 /* Align the enlarged header logo flush with the left edge. */
 .site-header{padding-left:0;}
