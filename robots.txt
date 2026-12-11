@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alafiaagriculture.com/sitemap.xml
+Sitemap: https://alafiaagricultural.com/sitemap.xml
